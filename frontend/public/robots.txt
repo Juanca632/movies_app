@@ -1,0 +1,21 @@
+# A portfolio demo: not meant to be crawled or indexed (every title links to dozens more, so
+# crawlers never finish and each page costs API calls). Link-preview bots stay allowed so shared
+# links still get a card; keep this list in sync with the user-agent rule in vercel.json.
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: WhatsApp
+User-agent: TelegramBot
+User-agent: Twitterbot
+User-agent: Slackbot
+User-agent: Discordbot
+User-agent: LinkedInBot
+User-agent: SkypeUriPreview
+User-agent: Pinterestbot
+User-agent: redditbot
+User-agent: Embedly
+User-agent: Mastodon
+User-agent: Bluesky
+Allow: /
+
+User-agent: *
+Disallow: /
