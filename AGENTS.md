@@ -104,7 +104,8 @@ Rules:
 
 - Never hardcode keys. A TMDB key was once committed (commit 9924824); treat it as compromised.
 - Security headers (CSP...) are duplicated in `vercel.json` and `frontend/nginx.conf`. **Keep them identical.**
-- The link-preview user-agent rule is also duplicated in `vercel.json` and `frontend/nginx.conf`. **Keep them identical.**
+- The link-preview user-agent rule is also duplicated in `vercel.json`, `frontend/nginx.conf` and `frontend/public/robots.txt`. **Keep them identical.**
+- Not meant to be crawled: `robots.txt` disallows everything except the link-preview bots, and every response carries `X-Robots-Tag: noindex, nofollow` (also in both configs). Bots that ignore that are left to the Vercel Firewall (AI Bots and Bot Protection rules, set in the dashboard).
 - Anything that spends money (Claude, OMDb) has limits and caching; keep it that way.
 - `pages/PrivacyPage.tsx` is the privacy policy registered with Google for sign-in. Update it (and its date) whenever the data the app stores or sends changes.
 
